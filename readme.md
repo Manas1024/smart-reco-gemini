@@ -30,6 +30,7 @@ venv\Scripts\activate
 
 python -m pip install --upgrade pip setuptools wheel
 pip install -r requirements.txt
+
 Run
 uvicorn app:app --reload --port 8000
 
@@ -73,7 +74,7 @@ Response (example)
 }
 
 
-Notes:
+## Notes:
 
 method is "embedding" when Gemini embeddings succeed.
 
